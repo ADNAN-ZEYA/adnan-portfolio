@@ -9,7 +9,7 @@ export function ContactCTA(){return <section className="contact-band"><div class
 export function HomeContent() {
  return <>
  <section className="signature wrap"><div className="signature-copy"><span className="eyebrow">Software engineer / AI product developer</span>
- <h1>Adnan Zeya<span>.</span></h1><h2>Building intelligent, secure and scalable digital products.</h2>
+ <h1>Adnan Zeya</h1><h2>Building intelligent, secure and scalable digital products.</h2>
  <p>I develop intelligent, secure and scalable digital products across healthcare, FinTech, artificial intelligence and cloud infrastructure.</p>
  <div className="hero-actions"><Link prefetch={false} className="button" href="/work">Explore my work <ArrowRight size={18}/></Link><Link prefetch={false} className="button secondary" href="/contact">Let’s build something</Link></div>
  <div className="hero-social"><a href="https://www.linkedin.com/in/adnan-zeya/">LinkedIn ↗</a><a href="https://github.com/ADNAN-ZEYA">GitHub ↗</a><a href="mailto:adnanzeya5@gmail.com">Email ↗</a></div></div>
