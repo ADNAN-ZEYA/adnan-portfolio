@@ -1,197 +1,30 @@
-<!-- Header -->
-<div align="center">
+# Adnan Zeya — Portfolio
 
-```
-╔═══════════════════════════════════════════════════════════════╗
-║                                                               ║
-║       ██████╗ ███████╗██╗   ██╗ ██████╗ ██████╗ ███████╗     ║
-║       ██╔══██╗██╔════╝██║   ██║██╔═══██╗██╔══██╗██╔════╝     ║
-║       ██║  ██║█████╗  ██║   ██║██║   ██║██████╔╝███████╗     ║
-║       ██║  ██║██╔══╝  ╚██╗ ██╔╝██║   ██║██╔═══╝ ╚════██║     ║
-║       ██████╔╝███████╗ ╚████╔╝ ╚██████╔╝██║     ███████║     ║
-║       ╚═════╝ ╚══════╝  ╚═══╝   ╚═════╝ ╚═╝     ╚══════╝     ║
-║                                                               ║
-║                    [ DevOps · Full Stack ]                    ║
-║                                                               ║
-╚═══════════════════════════════════════════════════════════════╝
+A Next.js App Router portfolio for commercial work, independent projects, experience and client enquiries. Source certificates and private documents remain under assets. See [release readiness](docs/qa/release/READINESS.md) for current verification.
+
+## Local setup
+
+Use Node.js 20.9 or newer (Node 22 recommended).
+
+```powershell
+npm ci
+Copy-Item .env.example .env.local
+npm run dev
 ```
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-00D4FF?style=for-the-badge&logo=firefox&logoColor=black)](https://adnan-zeya.github.io/adnan-portfolio/)
+Open the URL printed by Next.js. Set `NEXT_PUBLIC_SITE_URL` to the eventual public origin before production builds. Email delivery additionally needs the server-only variables in `.env.example`; see `docs/DEPLOYMENT.md`. Until configured, the enquiry form reports that it is unavailable and provides an email fallback.
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=2500&pause=800&color=00D4FF&center=true&vCenter=true&width=600&lines=Securing+Cloud+Infrastructure...;Automating+CI%2FCD+Pipelines...;Building+Full+Stack+Systems...;Penetration+Testing+%26+VAPT...;Engineering+the+Digital+Future...)](https://git.io/typing-svg)
-
-<img src="https://komarev.com/ghpvc/?username=ADNAN-ZEYA&style=flat-square&color=00d4ff&label=PROFILE+VIEWS" alt="profile views"/>
-
-</div>
-
----
-
-## `$ whoami`
-
-```json
-{
-  "name"     : "Adnan Zeya",
-  "role"     : "DevOps & Full Stack Engineer",
-  "college"  : "SRM Institute of Science & Technology",
-  "degree"   : "B.Tech CSE (2023–2027)",
-  "cgpa"     : 8.67,
-  "location" : "Chennai, India",
-  "status"   : [
-    "DevOps Intern @ MK CognitionX Tech LLP",
-    "Open Source Intern @ Vicharanashala Lab · IIT Ropar"
-  ],
-  "open_to"  : ["DevOps", "Full Stack", "Remote"],
-  "contact"  : "adnanzeya5@gmail.com"
-}
+```powershell
+npm run typecheck
+npm run lint
+npm run build
+npm start
 ```
 
----
+## Content
 
-## `$ ls skills/`
+Edit the typed arrays in `src/content/data.ts` to update projects, skills, experience, recognition and services. Project `missing` fields are internal and are not rendered. Routes and reusable presentation components live in `src/app` and `src/components`. The provided résumé remains outside the public application pending explicit publication approval.
 
-<table>
-<tr>
-<td valign="top" width="50%">
+## Deployment
 
-**☁️ DevOps & Cloud**
-```
-Docker          GitHub Actions   Terraform
-AWS EC2/S3/IAM  Nginx            Linux/Bash
-Docker Compose  AWS CloudWatch   Podman
-```
-
-**🔒 Security**
-```
-Wireshark       Nmap            Burp Suite
-OWASP Top 10    VAPT            Pen Testing
-SQL Injection   XSS/CSRF        Trivy CVE
-```
-
-</td>
-<td valign="top" width="50%">
-
-**⚡ Full Stack**
-```
-Next.js 14      React.js        Node.js
-FastAPI         Supabase        PostgreSQL
-REST APIs       Express.js      Prometheus
-```
-
-**🧠 Languages & Core**
-```
-Python          C++             JavaScript
-C               SQL             Bash
-DSA             OOP             Networking
-```
-
-</td>
-</tr>
-</table>
-
----
-
-## `$ cat projects.json`
-
-### 🚀 [FinTrack — Personal Finance Manager](https://github.com/ADNAN-ZEYA/Expense-Tracker)
-> **Full Stack + Complete DevOps Pipeline**
-
-```yaml
-stack:    Next.js 14 · Supabase · Docker · GitHub Actions · AWS EC2 · Nginx · Trivy
-pipeline: Code → Build → CVE Scan → Docker Hub → SSH Deploy → EC2
-security: JWT Auth · Row Level Security · Trivy CVE Scanning
-monitor:  Prometheus + Grafana · Live dashboards
-```
-
----
-
-### 🤖 [AI Website Builder](https://github.com/ADNAN-ZEYA/Website_Builder)
-> **AI-Powered Page Generation**
-
-```yaml
-stack:   Node.js · Gemini API · Docker · Kubernetes
-feature: Natural language → complete responsive webpage
-devops:  Dockerized · Kubernetes manifests for scale
-```
-
----
-
-### 🧠 [Smart Task Analyzer](https://github.com/ADNAN-ZEYA/smart-task-analyzer)
-> **Custom Algorithm + Django REST API**
-
-```yaml
-stack:     Python · Django · REST API · SQLite
-algorithm: Weighted Decay · Dependency Graph · Hyperbolic Urgency
-feature:   4 scoring vectors · Quick Wins mode · SaaS dashboard
-```
-
----
-
-### 🛡️ [SafeChat — Cyberbullying Detection](https://github.com/ADNAN-ZEYA/SafeChat)
-> **Real-time NLP Pipeline**
-
-```yaml
-stack:    Python · Scikit-Learn · TF-IDF · FastAPI
-accuracy: 98% classification accuracy
-feature:  Real-time toxic content detection from live streams
-```
-
----
-
-### 📄 [AI Resume Scorer](https://github.com/ADNAN-ZEYA/AI-Powered-Resume-Scoring-and-Feedback)
-> **ML Scoring Pipeline**
-
-```yaml
-stack:    Python · TF-IDF · RandomForestRegressor · FastAPI
-accuracy: R²=0.9708 · MAE=2.44 · RMSE=3.83
-feature:  Real-time scoring + structured feedback via FastAPI
-```
-
----
-
-## `$ cat stats.sh`
-
-<div align="center">
-
-[![GitHub Streak](https://streak-stats.demolab.com?user=ADNAN-ZEYA&theme=merko&background=050d1a&border=0a2040&ring=00d4ff&fire=ff3366&currStreakLabel=00d4ff&sideLabels=7a9cc0&dates=7a9cc0)](https://git.io/streak-stats)
-
-</div>
-
----
-
-## `$ cat achievements.log`
-
-```
-[✓] TCS CodeVita Season 13         — Global Rank 381
-[✓] Bajaj FinServ Ideathon 2024    — 2nd Position
-[✓] TechKnow 2023-24               — Best Project Award (IoT/Robotics)
-[✓] SRM ACM Conclave               — Certificate of Appreciation
-[✓] AWS Cloud Practitioner         — In Progress
-```
-
----
-
-## `$ ping adnan`
-
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/adnan-zeya-763511255)
-[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/Adnanzeya/)
-[![GeeksForGeeks](https://img.shields.io/badge/GeeksforGeeks-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white)](https://www.geeksforgeeks.org/profile/adnanzqvdz)
-[![Email](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:adnanzeya5@gmail.com)
-[![Portfolio](https://img.shields.io/badge/Portfolio-00D4FF?style=for-the-badge&logo=firefox&logoColor=black)](https://adnan-zeya.github.io/adnan-portfolio)
-[![Resume](https://img.shields.io/badge/Resume-PDF-FF3366?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://adnan-zeya.github.io/adnan-portfolio/assets/docs/Adnan_Zeya_Resume_2026.pdf)
-
-</div>
-
----
-
-<div align="center">
-
-```
-╔══════════════════════════════════════════════╗
-║   "Build secure. Automate everything.        ║
-║    Ship fast."                               ║
-╚══════════════════════════════════════════════╝
-```
-
-</div>
+Deploy the Next.js application to a Node-compatible host such as Vercel; GitHub Pages cannot run its enquiry endpoint. Follow `docs/DEPLOYMENT.md` for environment, rate limiting, DNS and verification. No deployment has been performed.

@@ -1,0 +1,72 @@
+[
+  {
+    "theme": "dark",
+    "path": "/",
+    "violations": []
+  },
+  {
+    "theme": "dark",
+    "path": "/work",
+    "violations": []
+  },
+  {
+    "theme": "dark",
+    "path": "/services",
+    "violations": []
+  },
+  {
+    "theme": "dark",
+    "path": "/about",
+    "violations": []
+  },
+  {
+    "theme": "dark",
+    "path": "/experience",
+    "violations": []
+  },
+  {
+    "theme": "dark",
+    "path": "/contact",
+    "violations": []
+  },
+  {
+    "theme": "dark",
+    "path": "/work/aegiscode",
+    "violations": []
+  },
+  {
+    "theme": "light",
+    "path": "/",
+    "violations": []
+  },
+  {
+    "theme": "light",
+    "path": "/work",
+    "violations": []
+  },
+  {
+    "theme": "light",
+    "path": "/services",
+    "violations": []
+  },
+  {
+    "theme": "light",
+    "path": "/about",
+    "violations": []
+  },
+  {
+    "theme": "light",
+    "path": "/experience",
+    "violations": []
+  },
+  {
+    "theme": "light",
+    "path": "/contact",
+    "violations": []
+  },
+  {
+    "theme": "light",
+    "path": "/work/aegiscode",
+    "violations": []
+  }
+]
